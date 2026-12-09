@@ -409,7 +409,7 @@ strong { color: var(--text); font-weight: 600; }
 
 .figures {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   max-width: 820px;
   margin: 0 auto;
@@ -501,7 +501,7 @@ strong { color: var(--text); font-weight: 600; }
 
 .about {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: 1fr;
   gap: 22px;
 }
 .about .panel > p { color: var(--text-dim); }
@@ -793,7 +793,6 @@ strong { color: var(--text); font-weight: 600; }
 @media (max-width: 960px) {
   .menu a { padding: 8px 10px; }
   .about { grid-template-columns: 1fr; }
-  .figures { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 760px) {
@@ -840,10 +839,16 @@ strong { color: var(--text); font-weight: 600; }
   .glow { display: none; }
 }
 
+@media (max-width: 560px) {
+  .figures { grid-template-columns: 1fr; gap: 10px; }
+  .figure { display: flex; align-items: center; gap: 16px; padding: 12px 16px; text-align: left; }
+  .figure dt { flex: 0 0 76px; }
+  .figure dd { margin-top: 0; }
+}
+
 @media (max-width: 420px) {
   .status { font-size: 12.5px; padding: 8px 14px; text-align: left; }
   .cta-row .btn { flex: 1 1 auto; }
-  .figure { padding: 14px 8px; }
 }
 
 /* ---------- reduced motion ---------- */
